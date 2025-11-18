@@ -1,6 +1,6 @@
 # Skeletal Variation in Humans, Mammals, and Birds
 
-This repository contains a small data analysis project exploring how bones are
+This repository contains a data analysis project exploring how bones are
 distributed in the adult human skeleton, and how neck vertebrae counts vary
 across mammals and birds.
 
